@@ -1,1 +1,82 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Holoshelf</title><style>body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#121626;background:#fff}h1{font-size:28px}h2{margin-top:32px;font-size:20px}a{color:#2E6BFF}@media(prefers-color-scheme:dark){body{background:#0E1220;color:#F2F4FA}a{color:#6B93FF}}</style></head><body><h1>Holoshelf</h1><p>Know what your shelf is worth. A collection tracker and price guide for games, movies, records and cards.</p><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li></ul></body></html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Holoshelf | Track your collection of cards, games, records and movies</title>
+<meta name="description" content="Keep trading cards, games, vinyl, CDs and movies in one collection. Track condition and cost, check supported card prices and add your own estimates.">
+<meta name="theme-color" content="#101122">
+<link rel="canonical" href="https://tjcraw6589.github.io/holoshelf/">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--muted:#b7bbd3;--line:#363650;--spectrum:linear-gradient(110deg,#b89eff,#79d7ff,#91f3ca,#ffdc8c)}
+body{margin:0;background:radial-gradient(ellipse at 80% 20%,#252343,transparent 50%),#101122;color:#f8f8ff;font:17px/1.55 system-ui,sans-serif}
+header,main,footer{width:min(1120px,90%);margin:auto}
+header,footer,nav,.top,.item,.total{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:28px 0}
+header a,footer a{color:#e4ddff;text-underline-offset:4px;font-size:15px}
+nav{flex-wrap:wrap;gap:22px}
+.brand{font-size:22px;font-weight:800;letter-spacing:-1px;display:flex;align-items:center;gap:11px}
+.mark{display:inline-block;width:28px;height:29px;background:var(--spectrum);clip-path:polygon(0 0,28% 0,28% 35%,70% 35%,70% 0,100% 0,100% 100%,70% 100%,70% 63%,28% 63%,28% 100%,0 100%)}
+.hero{display:grid;grid-template-columns:1.08fr 1fr;gap:7%;align-items:center;padding:66px 0 80px}
+small,.label{font-size:12px;letter-spacing:.13em;color:#aab4d3;font-weight:700;text-transform:uppercase}
+.label{color:#adf4d9}
+h1{font-size:clamp(44px,5.5vw,78px);line-height:1.03;letter-spacing:-.06em;margin:20px 0}
+h1 em{font-style:normal;background:var(--spectrum);color:transparent;background-clip:text}
+p{color:var(--muted);margin:12px 0 0}
+.lead{font-size:clamp(18px,1.6vw,22px);max-width:490px}
+.cta{display:inline-block;background:#cabdff;color:#15112d;padding:14px 22px;border-radius:16px;font-weight:750;text-decoration:none;margin-top:28px}
+.cta:hover{background:#e1dbff}
+.demo{border:1px solid transparent;border-radius:28px;background:linear-gradient(#191a30,#131425) padding-box,var(--spectrum) border-box;padding:clamp(16px,2.4vw,32px);box-shadow:0 28px 70px #0004}
+.top h2{font-size:21px;margin:0}
+.total{justify-content:flex-start;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin:10px 0 22px}
+output{font-size:42px;letter-spacing:-.055em;font-weight:750;line-height:1.1}
+.total span{color:#99edc7;font-size:15px}
+.item{padding:14px 0;border-top:1px solid var(--line);justify-content:flex-start}
+.art{height:58px;width:46px;flex:none;border-radius:6px;background:radial-gradient(circle at 35% 40%,#ffc186 18%,transparent 19%),linear-gradient(152deg,transparent 50%,#5551c6 51% 68%,#3e2784 69%),linear-gradient(#8c82ff,#ff8dd2);box-shadow:inset 0 0 0 1px #ffffff22}
+.disc{border-radius:50%;height:46px;background:radial-gradient(circle,#111 5%,#ffc774 7% 25%,transparent 26%),repeating-radial-gradient(circle,#283647 0 2px,#0e101b 3px 4px)}
+.card{background:linear-gradient(40deg,transparent 32%,#ffffff6b 45%,transparent 53%),radial-gradient(ellipse at top,#ffe39b,#bf5f77 36%,#513576 37%,#76e1d8);border:3px solid #dacd9d}
+.item b{font-size:16px;line-height:1.15}
+.item span{display:block;color:var(--muted);font-size:13px}
+button{margin-left:auto;cursor:pointer;font:inherit;font-weight:700;font-size:15px;padding:10px 12px;min-width:72px;min-height:44px;border:1px solid var(--line);border-radius:14px;background:transparent;color:#d5d9ee}
+button[aria-pressed=true]{background:#283846;color:#98f6cd;border-color:transparent}
+button:hover{border-color:#81caff}
+.demo p{font-size:14px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;padding:40px 0 60px;border-top:1px solid var(--line)}
+.features h2{font-size:22px;letter-spacing:-.03em;margin:0}
+footer{border-top:1px solid var(--line);padding:28px 0 36px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+@media(max-width:890px){.hero,.features{grid-template-columns:1fr;gap:32px}.hero{padding:38px 0 48px}main,header,footer{max-width:590px}.lead{max-width:none}h1{font-size:clamp(41px,10vw,65px)}.features{gap:24px}}
+@media(max-width:420px){.item{gap:9px}.top h2{font-size:18px}.top small{font-size:10px}.item b{font-size:14px}.item span{font-size:12px}button{min-width:60px;padding:8px}.demo{padding:16px}.hero{padding-top:20px}nav{gap:14px}}
+</style></head>
+<body>
+<header><div class="brand"><i class="mark" aria-hidden="true"></i>Holoshelf</div><a href="mailto:tyjcraw@gmail.com">Support</a></header>
+<main>
+<section class="hero">
+<div><div class="label">Coming to iPhone</div>
+<h1>Your collection.<br><em>One shelf.</em></h1>
+<p class="lead">Keep track of games, trading cards, vinyl, CDs and movies. See what you paid and what your collection could be worth.</p>
+<a class="cta" href="#sample">Try a sample collection ↓</a></div>
+<section class="demo" id="sample" aria-label="Sample collection">
+<div class="top"><h2>My collection</h2><small>Interactive demo</small></div>
+<div class="total"><output id="value" aria-live="polite">$118</output><span id="count">3 items</span></div>
+<div class="item"><i class="art" aria-hidden="true"></i><div><b>Solar Ridge</b><span>Game · $42</span></div><button aria-label="Include Solar Ridge" data-value="42" aria-pressed="true">✓</button></div>
+<div class="item"><i class="art disc" aria-hidden="true"></i><div><b>Night Garden</b><span>Vinyl · $28</span></div><button aria-label="Include Night Garden" data-value="28" aria-pressed="true">✓</button></div>
+<div class="item"><i class="art card" aria-hidden="true"></i><div><b>Coral Wisp</b><span>Card · $48</span></div><button aria-label="Include Coral Wisp" data-value="48" aria-pressed="true">✓</button></div>
+<p>Tap a check to remove an item. Tap Add to put it back. These fictional items and example values stay in your browser.</p>
+</section></section>
+<section class="features">
+<div><h2>Start without an account</h2><p>Build your collection on your phone. Record condition and what you paid. Sign in when you want to sync across devices.</p></div>
+<div><h2>Understand the numbers</h2><p>Check prices and history for supported trading cards. Enter your own estimates for games, records, movies and other items.</p></div>
+<div><h2>Choose what you need</h2><p>Track unlimited items for free. An optional Premium subscription adds price alerts, CSV export and an experience without ads.</p></div>
+</section></main>
+<footer>Holoshelf for iPhone<nav><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="mailto:tyjcraw@gmail.com">Contact</a></nav></footer>
+<script>
+const items=[...document.querySelectorAll('[data-value]')];
+for(const item of items) item.addEventListener('click',()=>{
+ const include=item.getAttribute('aria-pressed')!=='true';
+ item.setAttribute('aria-pressed',String(include));
+ item.textContent=include?'✓':'Add';
+ const shelf=items.filter(el=>el.getAttribute('aria-pressed')==='true');
+ document.getElementById('value').textContent='$'+shelf.reduce((total,el)=>total+Number(el.dataset.value),0);
+ document.getElementById('count').textContent=shelf.length+(shelf.length===1?' item':' items');
+});
+</script></body></html>
