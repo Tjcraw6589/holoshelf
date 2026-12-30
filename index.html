@@ -2,11 +2,11 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Holoshelf | Track your collection of cards, games, records and movies</title>
+<title>Curio Stubs | Track your collection of cards, games, records and movies</title>
 <meta name="description" content="Keep trading cards, games, vinyl, CDs and movies in one collection. Track condition and cost, check supported card prices and add your own estimates.">
 <meta name="theme-color" content="#101122">
 <link rel="canonical" href="https://tjcraw6589.github.io/holoshelf/">
-<style>
+<link rel="icon" href="favicon.svg"><style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;--muted:#b7bbd3;--line:#363650;--spectrum:linear-gradient(110deg,#b89eff,#79d7ff,#91f3ca,#ffdc8c)}
 body{margin:0;background:radial-gradient(ellipse at 80% 20%,#252343,transparent 50%),#101122;color:#f8f8ff;font:17px/1.55 system-ui,sans-serif}
@@ -46,17 +46,29 @@ button:hover{border-color:#81caff}
 footer{border-top:1px solid var(--line);padding:28px 0 36px;flex-wrap:wrap;color:var(--muted);font-size:14px}
 @media(max-width:890px){.hero,.features{grid-template-columns:1fr;gap:32px}.hero{padding:38px 0 48px}main,header,footer{max-width:590px}.lead{max-width:none}h1{font-size:clamp(41px,10vw,65px)}.features{gap:24px}}
 @media(max-width:420px){.item{gap:9px}.top h2{font-size:18px}.top small{font-size:10px}.item b{font-size:14px}.item span{font-size:12px}button{min-width:60px;padding:8px}.demo{padding:16px}.hero{padding-top:20px}nav{gap:14px}}
+
+:root{color-scheme:light;--muted:#494553;--line:#b4b0a1}body{background:#fff6e3;color:#191733}
+header{border-bottom:2px solid currentColor}header a,footer a{color:#2436ad}.label,.top small,.total span{font:700 14px/1.35 Consolas,monospace;color:#263ca5;text-transform:uppercase;letter-spacing:.05em}
+h1{font-family:Georgia,serif;line-height:.93;font-size:clamp(4.2rem,8.3vw,7.7rem);letter-spacing:-.07em}
+h1 em{background:none;color:#263bac;font-style:italic}.brand{font-weight:900;letter-spacing:-1.3px;font-size:26px}
+.cta,.cta:hover{color:white;background:#2436ad;border-radius:0;box-shadow:4px 4px #f58c5e}.cta:hover{background:#1a2674}
+.demo{background:#fffdf6;border:2px solid #191733;border-top:12px solid #2436ad;border-radius:0;box-shadow:9px 9px #f6a273;position:relative}
+.demo:after{content:"";display:block;margin-top:24px;height:23px;width:135px;background:repeating-linear-gradient(90deg,#191733 0 2px,transparent 2px 4px,#191733 4px 5px,transparent 5px 9px,#191733 9px 13px,transparent 13px 15px)}
+.item{border-top:1px dashed var(--line)}.item span{font-size:14px}output{font-family:Consolas,monospace;color:#2436ad}
+button{background:white;color:#191733;border:1px solid #2436ad;border-radius:0}button[aria-pressed=true]{background:#2436ad;color:white}
+.features{border-top:2px solid #191733}.features h2{font:700 26px Georgia,serif}
+@media(max-width:520px){h1{font-size:clamp(3.6rem,15vw,5.6rem)}.item{gap:9px}.top small{font-size:13px}.hero{padding-top:38px}.demo{box-shadow:5px 5px #f6a273}}
 </style></head>
 <body>
-<header><div class="brand"><i class="mark" aria-hidden="true"></i>Holoshelf</div><a href="mailto:tyjcraw@gmail.com">Support</a></header>
+<header><div class="brand"><img src="favicon.svg" width="43" height="43" alt="">Curio Stubs</div><a href="mailto:tyjcraw@gmail.com">Support</a></header>
 <main>
 <section class="hero">
 <div><div class="label">Coming to iPhone</div>
-<h1>Your collection.<br><em>One shelf.</em></h1>
-<p class="lead">Keep track of games, trading cards, vinyl, CDs and movies. See what you paid and what your collection could be worth.</p>
-<a class="cta" href="#sample">Try a sample collection ↓</a></div>
+<h1>Do I own<br><em>this one?</em></h1>
+<p class="lead">Before you buy another copy, check your collection. Keep the condition and purchase price of each record, game, movie or card on file.</p>
+<a class="cta" href="#sample">Try the sample ledger</a></div>
 <section class="demo" id="sample" aria-label="Sample collection">
-<div class="top"><h2>My collection</h2><small>Interactive demo</small></div>
+<div class="top"><h2>Sample ledger</h2><small>Try it</small></div>
 <div class="total"><output id="value" aria-live="polite">$118</output><span id="count">3 items</span></div>
 <div class="item"><i class="art" aria-hidden="true"></i><div><b>Solar Ridge</b><span>Game · $42</span></div><button aria-label="Include Solar Ridge" data-value="42" aria-pressed="true">✓</button></div>
 <div class="item"><i class="art disc" aria-hidden="true"></i><div><b>Night Garden</b><span>Vinyl · $28</span></div><button aria-label="Include Night Garden" data-value="28" aria-pressed="true">✓</button></div>
@@ -64,11 +76,11 @@ footer{border-top:1px solid var(--line);padding:28px 0 36px;flex-wrap:wrap;color
 <p>Tap a check to remove an item. Tap Add to put it back. These fictional items and example values stay in your browser.</p>
 </section></section>
 <section class="features">
-<div><h2>Start without an account</h2><p>Build your collection on your phone. Record condition and what you paid. Sign in when you want to sync across devices.</p></div>
-<div><h2>Understand the numbers</h2><p>Check prices and history for supported trading cards. Enter your own estimates for games, records, movies and other items.</p></div>
-<div><h2>Choose what you need</h2><p>Track unlimited items for free. An optional Premium subscription adds price alerts, CSV export and an experience without ads.</p></div>
+<div><h2>Start on your phone</h2><p>Build your collection on your phone. Record condition and what you paid. Sign in when you want to sync across devices.</p></div>
+<div><h2>Value by format</h2><p>Check prices and history for supported trading cards. Enter your own estimates for games, records, movies and other items.</p></div>
+<div><h2>Unlimited entries</h2><p>Track unlimited items for free. An optional Premium subscription adds price alerts, CSV export and an experience without ads.</p></div>
 </section></main>
-<footer>Holoshelf for iPhone<nav><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="mailto:tyjcraw@gmail.com">Contact</a></nav></footer>
+<footer>Curio Stubs for iPhone<nav><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="mailto:tyjcraw@gmail.com">Contact</a></nav></footer>
 <script>
 const items=[...document.querySelectorAll('[data-value]')];
 for(const item of items) item.addEventListener('click',()=>{
